@@ -21,3 +21,7 @@ Variable beginning with 'w' have internal use by Cwc and have default value. You
 Optimisation Level
 
 ***
+#### wDir : (Path)
+Current working directory
+
+***
