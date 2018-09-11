@@ -7,7 +7,7 @@ They are always inside bracket '{' '}'
 `-c src.cpp -o obj/{_sPlatform}/MyProject/`
 
 
-You can set a variable using this form: 
+You can set a variable using: 
 `-{YourVar}="Value"`
 
 
