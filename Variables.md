@@ -15,13 +15,24 @@ You can set a variable using this form:
 
 Variable beginning with 'w' have internal use by Cwc and have default value. You can also redefine these variables.
 
+Usual variables prefix:
+
+Prefix| Description | Example
+--- | --- | ---
+**s** | String | -{sName} = "Bob"
+**p** | Path | -{pExe} = "C:/Project/"
+**n** | Number | -{nTotal} = 5
+**b** | Boolean | -{bIsBool} = true
+
+
+
 ***
 
 #### wOpt : (Debug/O2/O3/OS)
 Optimisation Level
 
 ***
-#### wDir : (Path)
+#### wPath_Output: (Path)
 Current working directory
 
 ***
