@@ -31,11 +31,19 @@ Variable beginning with '_' have internal use by Cwc and have default value. You
 
 ***
 
-#### wOpt : (Debug/O2/O3/OS)
+#### _sOpt : (Debug/O2/O3/OS)
 Optimisation Level
 
 ***
-#### wPath_Output: (Path)
+#### _pOutput: (Path)
+Current output directory
+
+***
+#### _pProject: (Path)
 Current working directory
+
+***
+#### _pModule: (Path)
+Current module directory (Lib or Toolchain)
 
 ***
