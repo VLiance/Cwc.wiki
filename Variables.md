@@ -13,7 +13,7 @@ You can set a variable using:
 
 ## Form
 
-Variables require prefix followed by any uppercase letter
+Variables **require** prefix followed by any uppercase letter
 
 Usual variables prefix:
 
