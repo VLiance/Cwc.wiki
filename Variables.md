@@ -32,7 +32,12 @@ Note: There is no real check behind this, this is just for a conventional way
 Variable beginning with '_' have internal use by Cwc and have default value. You can also redefine these variables.
 
 ***
+#### _wToolchain : ([Server]/Author/Name/[Version])
+Download & Set current Toolchain
+###### Example: 
+`-#Run Build.cwc -{_wToolchain}= VLianceTool/WebRT`
 
+***
 #### _sOpt : (Debug/O2/O3/OS)
 Optimisation Level
 
