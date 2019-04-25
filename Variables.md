@@ -1,4 +1,5 @@
-## Using Vars
+***
+# Using Vars
 
 You can define and using varaible inside commands
 They are always inside bracket '{' '}'
@@ -25,9 +26,10 @@ Prefix| Description | Example
 **b** | Boolean | -{bIsBool} = true
 **w** | Wide ('/' separator) | -{wLib_GZE} = VLiance/GZE/v1.0
 
-Note: There is no real check behind this, this is just for a conventional way
+_Note: There is no real check behind this, this is just for a conventional way_
 
-## Built-in Vars List
+***
+# Built-in Vars List
 
 Variable beginning with '_' have internal use by Cwc and have default value. You can also redefine these variables.
 
