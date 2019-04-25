@@ -16,7 +16,7 @@ Lauch a makeFile, only one instance can be lauched at time
 `#Lauch "Build.cwMake"`
 
 ***
-#### #Build '([Server]/Author/Name/[Version])' (Default Server: Github[/releases])
+#### #Build '([Server]/Author/Name/[Version])' Default Server: Github[/releases]
 Download & Build a 'release' lib
 
 ###### Example: 
