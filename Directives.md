@@ -17,7 +17,7 @@ Lauch a makeFile, only one instance can be lauched at time
 
 ***
 #### #Build '([Server]/Author/Name/[Version])' (Default Server: Github[/releases])
-Build a predefined lib
+Download & Build a 'release' lib
 
 ###### Example: 
 `#Build VLiance/GZE/v1.0`
