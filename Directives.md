@@ -16,11 +16,11 @@ Lauch a makeFile, only one instance can be lauched at time
 `#Lauch "Build.cwMake"`
 
 ***
-#### #Build '(Author/Name)' (Host on Github)
+#### #Build '(Author/Name/[Version])' (Host on Github[/releases]) or '(Server/Author/Name)'
 Build a predefined lib
 
 ###### Example: 
-`#Build ""`
+`#Build VLiance/GZE/v1.0`
 
 ***
 #### #To 'File.(Type)' 
