@@ -23,7 +23,7 @@ Prefix| Description | Example
 **p** | Path | -{pExe} = "C:/Project/"
 **n** | Number | -{nTotal} = 5
 **b** | Boolean | -{bIsBool} = true
-
+**w** | Wide ('/' separator) | -{wLib_GZE} = VLiance/GZE/v1.0
 
 ## Built-in Vars List
 
