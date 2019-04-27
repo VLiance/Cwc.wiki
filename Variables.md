@@ -49,6 +49,10 @@ Optimisation Level
 Current output directory
 
 ***
+#### _pOutput_Bin: (Path)
+Current output binary directory
+
+***
 #### _pProject: (Path)
 Current working directory
 
