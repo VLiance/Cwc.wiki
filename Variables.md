@@ -41,7 +41,7 @@ Download & Set current Toolchain
 `-#Run Build.cwc -{_wToolchain}= VLianceTool/WebRT`
 
 ***
-#### _sPlatform : (Windows/Linux/Web_Emsc/Android/IOS)
+#### _sPlatform : (Windows/Linux/Web_Emsc/Android/IOS/...)
 Plateform name
 
 ***
