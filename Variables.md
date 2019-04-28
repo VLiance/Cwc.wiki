@@ -24,6 +24,7 @@ Prefix| Description | Example
 **p** | Path | -{pExe} = "C:/Project/"
 **n** | Number | -{nTotal} = 5
 **b** | Boolean | -{bIsBool} = true
+**a** | Array | -{aObj} = [obj1.cpp, obj2.cpp, ...]
 **w** | Wide ('/' separator) | -{wLib_GZE} = VLiance/GZE/v1.0
 
 _Note: There is no real check behind this, this is just for a conventional way_
