@@ -1,4 +1,4 @@
-Welcome to the Cwc wiki.
+## Welcome to the [Cwc](https://github.com/VLiance/Cwc/) wiki.
 
 Learn how this use Cwc, a very simple compiler.
 The modularity of it allow to plug any toochain and library easily. 
