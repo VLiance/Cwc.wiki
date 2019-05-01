@@ -1,4 +1,4 @@
-[Cwc](https://github.com/VLiance/Cwc): An intelligent front-end compiler
+### [*The CWeet compilation*](https://github.com/VLiance/Cwc/)
 ***
 See some demos:
 * [Demos](https://github.com/VLiance/Demos)
