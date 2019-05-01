@@ -5,10 +5,10 @@ The modularity of it allow to plug any toochain and library easily.
 
 It use standard compiler flag and logic, no complicate hidden subprocess, we quickly obtain a result with few and clear instruction.
 
-###First step:
+### First step:
 How to use:
 * [Directives](https://github.com/VLiance/Cwc/wiki/Directives)
 * [Variable](https://github.com/VLiance/Cwc/wiki/Variables)
 
-##Advanced:
+### Advanced:
 Build your own Toolchain:
