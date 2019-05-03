@@ -1,4 +1,4 @@
-First, when you set the variable {_wToolchain} in a .cwMake or .cwc file. Cwc will check for existence of the toolchain then is config file.
+First, when you set the variable {_wToolchain} in a .cwMake or .cwc file. Cwc will check for existence of the toolchain
 
 > _wToolchain : ([Server]/Author/Name[Type]/[Version])
 ###### Example:  
@@ -6,3 +6,6 @@ First, when you set the variable {_wToolchain} in a .cwMake or .cwc file. Cwc wi
 
 This will check for existence of LibRT, a C++ back-end compiler, in your Toolchain forder, then if not exist, it will be downloaded from Github.
 
+When the toolchain is correctly set-up, Cwc will search for is config file, this is where the data and specific compiler instructions are. This file is under the '.cwfg' extention, it must be in the root folder of the toolchain, or in any sub-folder (in this case it must be under a folder named 'cwc').
+
+## Config file (.cwfg)
