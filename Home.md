@@ -15,7 +15,7 @@ Toolchain  | From  | Target
 [WebRT](https://github.com/VLianceTool/WebRT) | Windows | Web (Wasm/JS)
 [DJGPP_RT](https://github.com/VLianceTool/DJGPP_RT) | Windows | DOS / OSdev
 [Elf_RT](https://github.com/VLianceTool/Elf_RT) | Windows | Linux / OSdev
-[LibRT(Debian)](https://github.com/VLianceTool/LibRT-Linux-Debian)| Linux | Linux, Window
+[LibRT(Debian)](https://github.com/VLianceTool/LibRT-Linux-Debian)| Linux | Linux
 
 ### First step:
 How to use:
