@@ -10,18 +10,10 @@ Run a subscript
 
 ***
 #### #Lauch 'File.(cwMake)'
-Lauch a makeFile, only one instance can be lauched at time
+Launch a makeFile, only one instance can be lauched at time
 
 ###### Example: 
-`#Lauch "Build.cwMake"`
-
-***
-#### #Build '([Server]/Author/Name/[Version])'
-Download & Build a 'release' lib
-* Default Server: Github[/releases]
-
-###### Example: 
-`#Build VLiance/GZE/v1.0`
+`#Launch "Build.cwMake"`
 
 ***
 #### #To 'File.(Type)' 
